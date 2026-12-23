@@ -2,15 +2,15 @@
   "schema": 1,
   "minecraft": "26.3",
   "fabric": {
-    "version": "0.7.10",
-    "file": "mods/amoryvoicechat-client-fabric-0.7.10.jar",
-    "size": 1065791,
-    "sha256": "2e8969572b6cfa5b5b3d6c6867243f4b156e82339fb5ec074595a1928ad85574"
+    "version": "0.7.11",
+    "file": "mods/amoryvoicechat-client-fabric-0.7.11.jar",
+    "size": 1034130,
+    "sha256": "6f972995c03614d2c08768fcf6382127ca400e41d67deca2a8fa116da4d1317b"
   },
   "forge": {
-    "version": "0.7.10",
-    "file": "mods/amoryvoicechat-client-forge-0.7.10.jar",
-    "size": 1480201,
-    "sha256": "300dfba2cb89aa95ce49f3a10f7a3e4b86414c1c1c373a2d15e026fce6402a34"
+    "version": "0.7.11",
+    "file": "mods/amoryvoicechat-client-forge-0.7.11.jar",
+    "size": 1448283,
+    "sha256": "eb8ef63082835cee5b6617dbd3256fc89331be436eac24355df08f1670891070"
   }
 }
